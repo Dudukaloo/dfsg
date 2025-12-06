@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesquisar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="pagina-dicas">
+
+<header>
+  <div class="titulo">
+      <img src="/Imagens/logo_já_voltou-removebg-preview.png" class="logo">
+      <h1>Já Voltou?</h1>
+  </div>
+  <div class="link">
+    <nav>
+      <ul>
+        <li><a href="login.html"><i class="fas fa-user"></i> Login</a></li>
+        <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="pesquisar.html"><i class="fas fa-search"></i> Pesquisar</a></li>
+        <li><a href="Segurança.html"><i class="fas fa-shield-alt"></i> Dicas de segurança</a></li>
+        <li><a href="ajuda.html"><i class="fas fa-question-circle"></i> Ajuda</a></li>
+      </ul>
+    </nav>
+  </div>
+  </header>
+  <body>
+  <div class="search-wrapper">
+    <input type="text" id="search-input" placeholder="Pesquisar..." autocomplete="off" />
+    <button id="search-button"><i class="fas fa-search"></i></button>
+  </div>
+    <ul id="suggestions"></ul>
+
+  <script>
+   
+    const data = [
+      "Aberta dos Morros",
+      "Agronomia",
+      "Anchieta",
+      "Arquepelogo",
+      "Auxiliadora",
+      "Azenha",
+      "Bela Vista",
+      "Belém Novo",
+      "Belém Velho",
+      "Boa vista",
+      "Bom Jesus",
+      "Bom fim",
+      "Camaquã",
+      "Campo Novo",
+      "Cascata",
+      "Cavalhada",
+      "Centro",
+      "Chácara das Pedras",
+      "Cidade Baixa",
+      "Cristal",
+      "Farrapos",
+      "Floresta",
+      "Guarujá",
+      "Higienópolis",
+      "Hipica",
+      "Humaita",
+      "Independência",
+      "Ipanema",
+      "Jardim Botânico",
+      "Jardim Leopoldina",
+      "Jardim Isabel",
+      "Lami",
+      "Medianeira",
+      "Menino Deus",
+      "Moinhos de Vento",
+      "Parque Santa Fé",
+      "Partenon",
+      "Passo D Areia",
+      "Petropolis",
+      "Ponto Grossa",
+      "Praia de Belas",
+      "Restinga",
+      "Rio Branco",
+      "Rubem Berta",
+      "Santa Tereza",
+      "Santana",
+      "São Caetano",
+      "Sarandi",
+      "Serraria",
+      "Sétimo Céu",
+      "Teresópolis",
+      "Três Figueiras",
+      "Tristeza",
+      "Vila Assunção",
+      "Vila Ipiranga",
+      "Vila Jardim",
+      "Vila Nova",
+      
+
+
+    
+
+
+    ];
+
+    const input = document.getElementById('search-input');
+    const suggestions = document.getElementById('suggestions');
+
+    input.addEventListener('input', () => {
+      const value = input.value.trim().toLowerCase();
+
+      if (!value) {
+        suggestions.style.display = 'none';
+        suggestions.innerHTML = '';
+        return;
+      }
+
+      const filtered = data.filter(item =>
+        item.toLowerCase().includes(value)
+      );
+
+      if (filtered.length === 0) {
+        suggestions.style.display = 'none';
+        suggestions.innerHTML = '';
+        return;
+      }
+
+      suggestions.innerHTML = filtered
+        .map(item => `<li>${item}</li>`)
+        .join('');
+      suggestions.style.display = 'block';
+
+      suggestions.querySelectorAll('li').forEach(li => {
+        li.addEventListener('click', () => {
+          input.value = li.textContent;
+          suggestions.style.display = 'none';
+        });
+      });
+    });
+
+    
+    document.addEventListener('click', (e) => {
+      if (!input.contains(e.target) && !suggestions.contains(e.target)) {
+        suggestions.style.display = 'none';
+      }
+    });
+  </script>
+
+
+
+    
+
+
+</body>
+</html>

@@ -1,0 +1,358 @@
+#map {
+  height: 350px;
+}
+
+#bairro{
+  display: contents;
+  justify-content: space-between;
+}
+
+header {
+  display: flex;             
+  align-items: center;      
+  justify-content: space-between; 
+  background-color: #00688B;    
+  padding: 10px 30px;
+  color: #ffffff;                 
+}
+
+.titulo {
+  display: flex;            
+  align-items: center;
+  gap: 15px;   
+}
+
+.titulo img {
+  max-width: 150px;
+  margin-left: -45px;
+}
+
+.titulo h1 {
+  margin: 0;                      
+  font-size: 1.8em;
+}
+
+.link nav ul {
+  display: flex;           
+  gap: 25px;                
+  list-style: none;         
+  margin: 0;
+  padding: 0;
+}
+
+.link nav ul li a {
+  text-decoration: none;     
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+.link nav ul li a:hover {
+  opacity: 0.8;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #00688B;
+    color: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body.pagina-dicas {
+  background-color: #f4f4f4;
+  color: #ffffff; 
+}
+
+.pagina-dicas main .container {
+  max-width: 800px;        
+  margin: 40px auto;      
+  padding: 30px 40px;      
+  background-color: #00688B; 
+  border-radius: 8px;     
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); 
+}
+
+.pagina-dicas h2 {
+  text-align: center;
+  font-size: 2.2em;
+  margin-bottom: 30px;
+}
+
+.pagina-dicas h3 {
+  font-size: 1.6em;
+  margin-bottom: 15px;
+}
+
+.pagina-dicas ul {
+  list-style-type: none; 
+  padding-left: 0; 
+}
+
+.pagina-dicas main li {
+  font-size: 1.05em;                                  
+  line-height: 1.7;
+  margin-bottom: 15px; 
+  padding-left: 25px;      
+  position: relative;
+  list-style-type: none;   
+}
+
+.pagina-dicas main li::before {
+  content: '✔';
+  color: #007BFF;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+  top: 1px;
+}
+
+#bairro{
+  display: flex;
+  justify-content: space-between;
+}
+
+.sugestoes textarea {
+  width: 50%;
+  min-height: 200px; 
+  box-sizing: border-box; 
+}
+
+body.pagina-login {
+  background-color: #00688B;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+  color: #333;
+}
+
+body.pagina-login {
+  background-color: #00688B;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  font-family: sans-serif;
+  color: #333;
+}
+
+.login-box {
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  width: 90%;         
+  max-width: 400px;   
+  margin: 0 auto;    
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.login-box label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.login-box input[type="text"],
+.login-box input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 20px;
+  background-color: #00688B;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.login-box button:hover {
+  background-color: #005070;
+}
+
+.login-box .message {
+  margin-top: 15px;
+  font-size: 0.9em;
+  color: red;
+}
+  
+    
+    .center-wrapper {
+      display: flex;
+      justify-content: center; 
+      align-items: center;   
+      height: 100vh;          
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    .search-wrapper {
+      display: flex;
+      align-items: center;
+    }
+
+    #search-input {
+      padding: 10px;
+      font-size: 1em;
+      width: 250px;
+      border: 2px solid #ccc;
+      border-radius: 4px 0 0 4px;
+      outline: none;
+    }
+
+    #search-button {
+      padding: 10px;
+      border: 2px solid #ccc;
+      border-left: none;
+      background-color: #00688B;
+      color: rgb(255, 255, 255);
+      border-radius: 0 4px 4px 0;
+      cursor: pointer;
+    }
+
+    #search-button:hover {
+      background-color: #005070;
+    }
+
+    #suggestions {
+      margin-top: 8px;
+      width: 250px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      max-height: 200px;
+      overflow-y: auto;
+      background: white;
+      list-style: none;
+      padding: 0;
+      display: none;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    #suggestions li {
+      padding: 8px;
+      cursor: pointer;
+    }
+
+    #suggestions li:hover {
+      background-color: #f0f0f0;
+    }
+
+    #search-input {
+  color: black;
+}
+
+
+#search-input::placeholder {
+  color: black;
+}
+
+
+#suggestions li {
+  color: black;
+}
+
+.criar-conta {
+    margin-top: 10px;
+    text-align: center;
+}
+
+.criar-conta a {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.criar-conta a:hover {
+    text-decoration: underline;
+}
+
+.criar-conta a {
+    color: #2266ee;
+}
+
+.container {
+    width: 350px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.container input {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Botão "Entrar" */
+.btn-entrar {
+    background: #4a90e2;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    margin-top: 5px;
+}
+
+.btn-entrar:hover {
+    background: #357ac9;
+}
+
+/* Centralizar link de criar conta */
+.criar-conta {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.criar-conta a {
+    color: #4a00aa;
+    text-decoration: none;
+}
+
+.criar-conta a:hover {
+    text-decoration: underline;
+}
+
+#status-card {
+    width: 90%;
+    max-width: 420px;
+    margin: 20px auto;
+    padding: 18px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    font-family: Arial, sans-serif;
+    display: none;
+}
+
+#status-card h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+#status-card p {
+    margin-top: 6px;
+    font-size: 16px;
+    color: #444;
+}
